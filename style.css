@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Momo+Signature&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Storm&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+header {
+  background-color: rgb(38, 52, 110);
+  color: white;
+  width: 100%;
+  height: 100vh;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+.Login {
+  list-style: none;
+}
+
+.btn {
+  display: flex;
+  gap: 20px;
+}
+
+.btn-first {
+  padding: 8px 20px;
+  border: none;
+  background: none;
+  color: white;
+  font-weight: 600;
+}
+.btn-second {
+  padding: 8px 20px;
+  border-radius: 5px;
+  border: none;
+  background-color: rgba(27, 199, 104, 1);
+  color: white;
+  font-weight: 600;
+}
+
+.main-doctors {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 60px;
+}
+.main-doctor-text h4 {
+  color: rgba(27, 199, 104, 1);
+  padding-bottom: 30px;
+}
+
+.main-doctor-text h1 {
+  font-size: 60px;
+  padding-bottom: 20px;
+}
+.main-doctor-text p {
+  padding-bottom: 30px;
+}
+
+.main-doc-btn {
+  display: flex;
+  gap: 10px;
+}
+.doc-first-btn {
+  padding: 15px 40px;
+  border-radius: 5px;
+  border: none;
+  background-color: rgba(27, 199, 104, 1);
+  color: white;
+  font-weight: 700;
+}
+.doc-second-btn {
+  padding: 15px 40px;
+  border-radius: 5px;
+  color: rgba(27, 199, 104, 1);
+  border: 1px solid rgba(27, 199, 104, 1);
+  background: none;
+  font-weight: 700;
+}
+
+.appointment-main {
+  padding: 70px 0;
+}
+.appointment-main h4 {
+  color: rgba(27, 199, 104, 1);
+  padding-bottom: 30px;
+}
+.appointment-main h1 {
+  padding-bottom: 20px;
+  /* box-shadow: 8px 7px 23px 0px rgba(34, 60, 80, 0.2); */
+}
+
+.appoinment-flex {
+  display: flex;
+  justify-content: space-between;
+}
+
+.appoinment-box {
+  width: 250px;
+  height: 315px;
+  box-shadow: 10px 10px 23px -1px rgba(34, 60, 80, 0.2);
+  padding: 50px;
+}
+.appoinment-f-img {
+  padding-bottom: 15px;
+}
+.appoinment-box h3 {
+  padding-bottom: 15px;
+}
+.line {
+  padding-bottom: 15px;
+}
+.appoinment-box p {
+  color: rgb(132, 132, 132);
+  line-height: 22px;
+}
+
+
+
+.add-bg {
+  background-color: rgba(27, 199, 104, 1);
+  color: white;
+}
+.add-bg p {
+  color: rgb(224, 224, 224);
+}
+
+.appoinment-flex .appoinment-box:nth-child(2) {
+  margin-top: 50px;
+}
+.appoinment-flex .appoinment-box:nth-child(4) {
+  margin-top: 50px;
+}
+.add-mt {
+  padding-top: 80px;
+}
+
+
+
+
+.doctors-box {
+  width: 238px;
+  height: 300px;
+}
+.appointment-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+.appointment-flex h3 {
+  color: rgba(27, 199, 104, 1);
+}
+
+.star {
+  display: flex;
+  gap: 5px;
+  padding: 5px;
+  background-color: rgba(38, 51, 93, 1);
+  color: white;
+  border-radius: 20px;
+}
+
+.doctors-box-text {
+  padding: 0px 20px;
+}
+
+.sit {
+  font-weight: 800;
+  line-height: 23px;
+  padding-bottom: 15px;
+  color: rgba(37, 43, 66, 1);
+}
+.focus-p {
+  font-weight: 400;
+  padding-bottom: 15px;
+}
+
+.download {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 13px;
+}
+.download p {
+  font-weight: 700;
+  color: gray;
+}
+
+.price {
+  color: gray;
+  font-weight: 700;
+  padding-bottom: 13px;
+}
+span {
+  color: rgb(49, 49, 224);
+}
+
+.appointment-btn {
+  background: none;
+  border: 1.5px solid rgba(27, 199, 104, 1);
+  border-radius: 20px;
+  padding: 10px 20px;
+  color: rgba(27, 199, 104, 1);
+  font-weight: 600;
+}
+
+.flex-img-icons {
+  position: relative;
+}
+.flex-img-icons img {
+  position: absolute;
+  top: -60px;
+  left: 25px;
+}
+
+.sale {
+  position: relative;
+}
+.sale img {
+  position: absolute;
+  top: -293px;
+  left: -10px;
+}
+.our-doctors {
+  display: flex;
+  justify-content: space-between;
+}
+#best-bg-color {
+  background-color: rgba(38, 51, 93, 1);
+  margin-top: 500px;
+  padding: 50px 0;
+}
+
+.the-best {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.the-best-text {
+  color: white;
+}
